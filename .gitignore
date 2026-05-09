@@ -1,0 +1,28 @@
+# Yüklü paketler ve ortam değişkenleri
+.env
+.venv
+env/
+venv/
+
+# Derlenmiş Python dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Veritabanı (Müşteri bilgileri veya loglar gizli kalması gerekiyorsa)
+# Eğer db projenin bir parçasıysa burayı açabilirsiniz ancak güvenlik için yerel db'lerin git'e atılmaması önerilir.
+*.sqlite
+*.sqlite3
+*.db
+
+# Çeviriler ve Loglar
+*.log
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
